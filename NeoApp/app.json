@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "ElectroRead PH",
+    "slug": "electroread-ph",
+    "scheme": "electroreadph",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ph.example.electroread"
+    },
+    "android": {
+      "package": "ph.example.electroread",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow ElectroRead PH to access the camera to capture meter readings.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      "expo-font",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ee508ce0-9325-4b0c-915b-3302ddbd229c"
+      }
+    },
+    "owner": "neoproject"
+  }
+}
